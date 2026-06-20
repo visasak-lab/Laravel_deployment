@@ -32,8 +32,8 @@ const submit = async () => {
 </script>
 
 <template>
-  <div class="card border-0 shadow-lg" style="background: linear-gradient(180deg, #bbdefb 0%, #e3f2fd 100%);">
-    <div class="card-header border-0 py-3" style="background: linear-gradient(90deg, #03a9f4 0%, #2196f3 100%);">
+  <div class="card border-0 shadow-lg" style="background: linear-gradient(180deg, #f8bbd0 0%, #fce4ec 100%);">
+    <div class="card-header border-0 py-3" style="background: linear-gradient(90deg, #e91e63 0%, #ad1457 100%);">
       <h5 class="mb-0 text-white d-flex align-items-center">
         <span class="me-2">✨</span> Add New Category
       </h5>
@@ -44,17 +44,17 @@ const submit = async () => {
         <div class="mb-3">
           <label class="form-label fw-medium text-dark">Name <span class="text-danger">*</span></label>
           <input v-model="name" class="form-control form-control-lg" 
-                 style="border: 2px solid #90caf9; background: rgba(255,255,255,0.9);"
+                 style="border: 2px solid #f48fb1; background: rgba(255,255,255,0.9);"
                  placeholder="e.g., Electronics, Books, Clothing..." required :disabled="loading" />
         </div>
         <div class="mb-3">
           <label class="form-label fw-medium text-dark">Description</label>
           <textarea v-model="description" class="form-control" rows="3"
-                    style="border: 2px solid #90caf9; background: rgba(255,255,255,0.9);"
+                    style="border: 2px solid #f48fb1; background: rgba(255,255,255,0.9);"
                     placeholder="Tell us more about this category..." :disabled="loading"></textarea>
         </div>
         <button type="submit" class="btn btn-lg w-100 text-white fw-medium" 
-                style="background: linear-gradient(90deg, #2196f3 0%, #03a9f4 100%); border: none;"
+                style="background: linear-gradient(90deg, #ad1457 0%, #e91e63 100%); border: none; box-shadow: 0 4px 12px rgba(233,30,99,0.3);"
                 :disabled="loading">
           <span v-if="loading" class="spinner-border spinner-border-sm me-2"></span>
           {{ loading ? 'Adding...' : '➕ Add Category' }}
